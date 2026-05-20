@@ -92,8 +92,13 @@ const ShieldIcon = () => (
     />
     <motion.path
       variants={{
-        animate: { pathLength: [0, 1], opacity: [0, 1] },
-        transition: { duration: 0.8 },
+        animate: {
+          pathLength: [0, 1],
+          opacity: [0, 1],
+          transition: {
+            duration: 0.8,
+          },
+        },
       }}
       strokeLinecap="round"
       strokeLinejoin="round"
